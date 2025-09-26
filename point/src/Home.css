@@ -1,0 +1,229 @@
+.home {
+  width: 393px;
+}
+
+.home-header {
+  height: 58px;
+  display: flex;
+  justify-content: space-between;
+}
+.home-notice {
+  width: 393px;
+  height: 40px;
+  border-top: 1px solid #ededed;
+  border-bottom: 1px solid #ededed;
+  background: #f5f5f5;
+}
+
+.header-menu {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  margin-left: 16px;
+  margin-top: 17px;
+}
+
+.header-alert {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  margin-right: 16px;
+  margin-top: 17px;
+}
+
+.home-notice {
+  display: flex;
+  align-items: center;
+}
+.notice-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  aspect-ratio: 1/1;
+  margin-left: 18px;
+}
+
+.notice-text {
+  color: #171717;
+  font-family: Pretendard;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 100%; /* 13px */
+  letter-spacing: -0.26px;
+  margin-left: 12px;
+}
+
+.home-profile {
+  width: 361px;
+  height: 221px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  border: 1px solid #e5e5e5;
+  background: #fff;
+  margin: 16px auto;
+  box-sizing: border-box;
+}
+
+.profile-content-with-padding {
+  padding: 22px 16px 0 18px;
+}
+
+.profile-info {
+  display: flex;
+}
+.profile-photo {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  aspect-ratio: 1/1;
+  border-radius: 48px;
+  background: url(<path-to-image>) lightgray 50% / cover no-repeat;
+}
+
+.profile-name {
+  color: #171717;
+  font-family: Pretendard;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 100%; /* 18px */
+  margin-left: 14px;
+  margin-top: 5px;
+  margin-bottom: 0;
+}
+
+.profile-school {
+  color: #999;
+  font-family: Pretendard;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 100%; /* 14px */
+  margin-left: 14px;
+  margin-top: 6px;
+}
+.level-info {
+  display: flex;
+  justify-content: space-between;
+}
+.level {
+  color: #525252;
+  font-family: Pretendard;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 100%; /* 13px */
+  letter-spacing: -0.26px;
+  margin-top: 0;
+  margin-bottom: 6px;
+}
+
+.level-bar {
+  width: 329px;
+  height: 8px;
+  flex-shrink: 0;
+  border-radius: 9999px;
+  background: #f5f5f5;
+}
+
+.xp-progress {
+  width: 240px;
+  height: 8px;
+  flex-shrink: 0;
+  border-radius: 9999px;
+  background: #171717;
+  position: absolute;
+  top: 215px;
+}
+
+.profile-pointinfo {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin-top: 32px;
+  text-align: center;
+}
+
+.infotitle {
+  color: #525252;
+  font-family: Pretendard;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 100%; /* 14px */
+  letter-spacing: -0.28px;
+  margin-bottom: 0;
+}
+.pointnum {
+  color: #171717;
+  text-align: center;
+  font-family: Ubuntu;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 100%; /* 22px */
+  letter-spacing: -0.22px;
+  margin-top: 8px;
+}
+
+.p {
+  color: #171717;
+  font-family: Pretendard;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 100%; /* 14px */
+  letter-spacing: -0.28px;
+}
+
+.attend {
+  width: 361px;
+  height: 50px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  background: #171717;
+  color: #fff;
+  font-family: Pretendard;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 200;
+  line-height: 100%; /* 14px */
+  letter-spacing: -0.28px;
+  margin-top: 16px;
+}
+
+.assign-progress {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 21px;
+  flex-shrink: 0;
+  margin-top: 32px;
+}
+.assign {
+  width: 106px;
+  height: 72px;
+  flex-shrink: 0;
+  padding: 0;
+  text-align: center;
+}
+.progress-title {
+  margin-top: 15px;
+  color: #525252;
+  font-family: Pretendard;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 100%; /* 13px */
+  letter-spacing: -0.26px;
+}
+.progress-num {
+  color: #171717;
+  text-align: center;
+  font-family: Ubuntu;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 100%; /* 24px */
+  letter-spacing: -0.24px;
+  margin-top: 6px;
+}
